@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url("/styles/header.css");
+@import url("/styles/banner.css");
+@import url("/styles/carrossel.css");
+@import url("/styles/topicos.css");
+@import url("/styles/contato.css");
+@import url("/styles/rodape.css");
+
+
+
+:root {
+    --cor-fundo: #EBECEE;
+    --cor-fundo-secundaria: #ffffff;
+    --cor-primaria: #EB9B00;
+    --cor-secundaria: linear-gradient(97.54deg, #002F52 35.49%, #326589 165.37%);
+    --cor-secundaria-sem-gradiente: #002F52;
+    --cor-categorias-rodape: #858585;
+    --cor-texto-rodape: #474646;
+    --cor-terciaria: #000000;
+    --fonte-principal: "Poppins";
+    --fonte-secundaria: "Josefin Sans";
+}
+
+body {
+    background-color: var(--cor-fundo);
+    font-family: var(--fonte-principal);
+    font-weight: 400;
+    font-size: 1rem;
+}
